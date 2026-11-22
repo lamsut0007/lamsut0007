@@ -1,16 +1,23 @@
-## Hi there 👋
+<div align="center">
+  <h1>DevOps Engineer</h1>
 
-<!--
-**limtruong0007/limtruong0007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <p>Helping startups and enterprises grow with reliable systems.<br />Feel free to reach out anytime.</p>
 
-Here are some ideas to get you started:
+  <p>
+    <a href="https://komarev.com/ghpvc/?username=limtruong0007&label=Profile%20Views&color=0e75b6&style=flat">
+      <img src="https://komarev.com/ghpvc/?username=limtruong0007&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+    </a>
+  </p>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<div align="center">
+  <p>I'm building <strong>viutils</strong> - a collection of free online tools for text, images, and more. Explore <strong><a href="https://viutils.com">viutils.com</a></strong></p>
+
+  <br/>
+
+  <a href="https://viutils.com">
+    <img src="./assets/viutils.png" alt="viutils Background Remover" width="85%" />
+  </a>
+</div>
