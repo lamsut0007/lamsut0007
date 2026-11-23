@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>DevOps Engineer</h1>
+  <h1>DevOps & Platform Engineer</h1>
 
   <p>Helping startups and enterprises grow with reliable systems.<br />Feel free to reach out anytime.</p>
 
